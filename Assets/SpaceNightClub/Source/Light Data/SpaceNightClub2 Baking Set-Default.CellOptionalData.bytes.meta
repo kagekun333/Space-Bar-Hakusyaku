@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1d841763c43da8a46a82ffa5fedb45f2
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 246412
+  packageName: Space Night Club (URP)
+  packageVersion: 1.0
+  assetPath: Assets/SpaceNightClub/Source/Light Data/SpaceNightClub2 Baking Set-Default.CellOptionalData.bytes
+  uploadId: 745731

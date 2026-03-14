@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5af52444c0364374c8544a7589acc0c5
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 112000000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 246412
+  packageName: Space Night Club (URP)
+  packageVersion: 1.0
+  assetPath: Assets/SpaceNightClub/Source/Light Data/LightingData.asset
+  uploadId: 745731

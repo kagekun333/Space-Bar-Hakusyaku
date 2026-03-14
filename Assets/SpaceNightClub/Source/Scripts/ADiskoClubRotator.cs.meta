@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: fef8a0e9d46789940b06bd23403fb3ee
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 246412
+  packageName: Space Night Club (URP)
+  packageVersion: 1.0
+  assetPath: Assets/SpaceNightClub/Source/Scripts/ADiskoClubRotator.cs
+  uploadId: 745731

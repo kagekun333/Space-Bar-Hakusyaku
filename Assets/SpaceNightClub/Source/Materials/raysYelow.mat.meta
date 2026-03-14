@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 81144923aa84dc24c8d030abd5a3f89b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 246412
+  packageName: Space Night Club (URP)
+  packageVersion: 1.0
+  assetPath: Assets/SpaceNightClub/Source/Materials/raysYelow.mat
+  uploadId: 745731
