@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -r \"abc00000000015058464662252606245\\\\|abc00000000015904349261975638105\\\\|abc00000000003912852376541527586\" 'c:/Users/Hakusyaku.DESKTOP-JJF7K4G/Space Bar Hakusyaku/Assets/SpaceNightClub/Prefabs' --include=*.meta -l)"
+    ]
+  }
+}
